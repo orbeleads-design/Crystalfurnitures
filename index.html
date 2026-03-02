@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Crystal Furnitures | Premium Chinioti Woodwork</title>
+    <meta name="description" content="Discover exquisite classic and modern Chinioti furniture handcrafted from premium Sheesham wood at Crystal Furnitures.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Custom Cursor -->
+    <div class="cursor-dot" data-cursor-dot></div>
+    <div class="cursor-outline" data-cursor-outline></div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="logo-container">
+            <h1 class="logo-text">
+                <span class="icon">♦</span>
+                CRYSTAL
+                <span class="subtext">FURNITURE'S</span>
+            </h1>
+        </div>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#collections">Collections</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <button class="nav-toggle" aria-label="toggle navigation">
+            <span class="hamburger"></span>
+        </button>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-bg" style="background-image: url('assets/hero_bg.png');"></div>
+        <div class="hero-overlay"></div>
+        <div class="hero-content fade-in-up">
+            <h2 class="hero-title">Timeless Elegance, <br> Crafted in Wood.</h2>
+            <p class="hero-subtitle">Modern and Classic Chinioti Furniture made with premium Sheesham Wood.</p>
+            <a href="#collections" class="btn btn-primary">Explore Collections</a>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about section-padding">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-text fade-in-up">
+                    <h3 class="section-title">The Art of Chinioti Craftsmanship</h3>
+                    <p>At Crystal Furnitures, we blend generations of master woodworking traditions with contemporary aesthetics. Every piece is meticulously carved from the finest Sheesham wood, ensuring unmatched durability and timeless beauty.</p>
+                    <p>Whether you're looking for ultra-modern minimalism or deeply intricate classic designs, our furniture is completely customizable to fit your vision.</p>
+                    <ul class="features-list">
+                        <li>♦ Premium Sheesham Wood</li>
+                        <li>♦ High-Quality Custom Finishes</li>
+                        <li>♦ 100% Customizable Designs</li>
+                        <li>♦ Traditional & Modern Selection</li>
+                    </ul>
+                </div>
+                <div class="about-image fade-in-up" style="transition-delay: 0.2s;">
+                    <div class="image-wrapper glassmorphism">
+                        <img src="assets/console_table.png" alt="Exquisite Chinioti Console Table">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Collections Section -->
+    <section id="collections" class="collections section-padding bg-light">
+        <div class="container">
+            <div class="text-center fade-in-up">
+                <span class="section-subtitle">Our Masterpieces</span>
+                <h3 class="section-title">Discover Our Collections</h3>
+            </div>
+
+            <div class="categories-nav fade-in-up">
+                <button class="category-btn active" data-category="bed_sets">Bed Sets</button>
+                <button class="category-btn" data-category="consoles">Consoles</button>
+                <button class="category-btn" data-category="sofa_sets">Sofa Sets</button>
+                <button class="category-btn" data-category="dining_sets">Dining Sets</button>
+                <button class="category-btn" data-category="wall_frames">Wall Frames</button>
+                <button class="category-btn" data-category="decor_items">Decor Items</button>
+            </div>
+
+            <!-- Dynamic Product Grid -->
+            <div class="products-grid" id="products-grid">
+                <!-- Products will be injected here by JS -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action -->
+    <section class="cta section-padding dark-section">
+        <div class="container text-center fade-in-up">
+            <h3 class="section-title text-light">Create Your Dream Space</h3>
+            <p class="text-light mb-8">Have a specific design in mind? Our master craftsmen can bring your vision to life.</p>
+            <a href="#contact" class="btn btn-primary">Contact Us for Custom Orders</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact" class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <h2 class="logo-text text-light">
+                        <span class="icon">♦</span> CRYSTAL
+                    </h2>
+                    <p>Elevating homes with the timeless beauty of Chinioti craftsmanship and premium Sheesham wood.</p>
+                </div>
+                <div class="footer-contact">
+                    <h4 class="footer-title">Contact Us</h4>
+                    <p><strong>Address:</strong><br> New furniture Market,<br> Chinioti road, Chiniot</p>
+                    <p class="mt-4"><strong>Phone:</strong><br> <a href="tel:+923219442325" class="contact-link">+92 321 9442325</a></p>
+                </div>
+                <div class="footer-links">
+                    <h4 class="footer-title">Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#collections">Collections</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; <span id="year"></span> Crystal Furnitures. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
